@@ -1,7 +1,7 @@
 export function findMax(arr) {
-    let highest = Infinity;
+    let highest = 0;
     for (let item of arr) {
-        if (item < highest) {
+        if (item > highest) {
             highest = item;
         }
     }
@@ -10,6 +10,5 @@ export function findMax(arr) {
 }
 
 export function reverseArray(arr) {
-    
-    
+    return arr.reverse();
 }
